@@ -12,8 +12,8 @@
   <DefaultLocale>nl-NL</DefaultLocale>
   <DisplayName DefaultValue="E-mail Vertaler"/>
   <Description DefaultValue="Vertaal e-mails automatisch naar het Nederlands"/>
-  <IconUrl DefaultValue="JOUW_GITHUB_PAGES_URL/icon-64.png"/>
-  <HighResolutionIconUrl DefaultValue="JOUW_GITHUB_PAGES_URL/icon-128.png"/>
+  <IconUrl DefaultValue="https://franskraanen.github.io/outlook-vertaler/icon-64.png"/>
+  <HighResolutionIconUrl DefaultValue="https://franskraanen.github.io/outlook-vertaler/icon-128.png"/>
   <SupportUrl DefaultValue="https://github.com"/>
   <AppDomains>
     <AppDomain>https://api.anthropic.com</AppDomain>
@@ -32,7 +32,7 @@
   <FormSettings>
     <Form xsi:type="ItemRead">
       <DesktopSettings>
-        <SourceLocation DefaultValue="JOUW_GITHUB_PAGES_URL/taskpane.html"/>
+        <SourceLocation DefaultValue="https://franskraanen.github.io/outlook-vertaler/taskpane.html"/>
         <RequestedHeight>550</RequestedHeight>
       </DesktopSettings>
     </Form>
@@ -83,13 +83,13 @@
 
     <Resources>
       <bt:Images>
-        <bt:Image id="Icon.16x16" DefaultValue="JOUW_GITHUB_PAGES_URL/icon-16.png"/>
-        <bt:Image id="Icon.32x32" DefaultValue="JOUW_GITHUB_PAGES_URL/icon-32.png"/>
-        <bt:Image id="Icon.80x80" DefaultValue="JOUW_GITHUB_PAGES_URL/icon-80.png"/>
+        <bt:Image id="Icon.16x16" DefaultValue="https://franskraanen.github.io/outlook-vertaler/icon-16.png"/>
+        <bt:Image id="Icon.32x32" DefaultValue="https://franskraanen.github.io/outlook-vertaler/icon-32.png"/>
+        <bt:Image id="Icon.80x80" DefaultValue="https://franskraanen.github.io/outlook-vertaler/icon-80.png"/>
       </bt:Images>
       <bt:Urls>
-        <bt:Url id="Commands.Url" DefaultValue="JOUW_GITHUB_PAGES_URL/commands.html"/>
-        <bt:Url id="Taskpane.Url" DefaultValue="JOUW_GITHUB_PAGES_URL/taskpane.html"/>
+        <bt:Url id="Commands.Url" DefaultValue="https://franskraanen.github.io/outlook-vertaler/commands.html"/>
+        <bt:Url id="Taskpane.Url" DefaultValue="https://franskraanen.github.io/outlook-vertaler/taskpane.html"/>
       </bt:Urls>
       <bt:ShortStrings>
         <bt:String id="GroupLabel" DefaultValue="Vertaler"/>
